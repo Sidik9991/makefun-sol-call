@@ -99,8 +99,18 @@ Cleared for bundle/check/submit.
 
 - 23d7595 makefun anchor: drand round 34525294
 - 2ec03ee LICENSE: MIT
+- e53284d SOL $65-$68 Saturday: $62.35 flush clears $46M longs (Uji 30/30) ← HEAD
 
 ## Status
 
-- BUILD DONE locally; Uji section complete and passing.
-- NOT yet committed / pushed / bundled / checked / submitted.
+- BUILD DONE; Uji section complete and passing.
+- PUSHED + VERIFIED: public repo https://github.com/Sidik9991/makefun-sol-call,
+  ls-remote == HEAD (e53284dba0ef12d56dfa5b5a597b07685ef59ba8). GitHub About:
+  homepage = bounty page, topics incl. makefun, description mentions make.fun.
+- NOT bundled / checked / submitted by this subagent: per the
+  makefun_bounty_entries skill, a subagent's own usage rows are written
+  only once its run completes, so the parent (main session) must run the
+  bundle with --muse-usage attached, then check, submit, and verify the
+  server status. This subagent's agent_id: fefb17e4-8344-4037-bb07-751e09c5a679.
+  Bundle with --prompt-origin scheduled; quota already verified can_submit
+  true (day cap 5 left, hard limit 40 left); round 1 cutoff 2026-12-04T18:58:02Z.
